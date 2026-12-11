@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.92.57](https://github.com/chanzuckerberg/fogg/compare/v0.92.56...v0.92.57) (2026-12-11)
+
+
+### Misc
+
+* Bump github.com/aws/aws-sdk-go-v2 from 1.48.0 to 1.48.1 ([#1251](https://github.com/chanzuckerberg/fogg/issues/1251)) ([7b1af63](https://github.com/chanzuckerberg/fogg/commit/7b1af63200ea36bc3f1c6fa2e859a71ad6f60265))
+* Bump github.com/aws/aws-sdk-go-v2 from 1.48.1 to 1.49.0 ([#1254](https://github.com/chanzuckerberg/fogg/issues/1254)) ([c688339](https://github.com/chanzuckerberg/fogg/commit/c68833969813e89fb90caf5aa5cb515ac7d5af4e))
+* Bump github.com/go-git/go-git/v5 from 5.19.3 to 5.19.4 ([#1253](https://github.com/chanzuckerberg/fogg/issues/1253)) ([d44a430](https://github.com/chanzuckerberg/fogg/commit/d44a4309a1f6fa5a4e6f212ed8e16e26ebdece67))
+* Bump github.com/klauspost/compress from 1.18.7 to 1.20.2 ([#1255](https://github.com/chanzuckerberg/fogg/issues/1255)) ([5582e90](https://github.com/chanzuckerberg/fogg/commit/5582e9027d80b5eab0e9f484a6566896825117da))
+
 ## [0.92.56](https://github.com/chanzuckerberg/fogg/compare/v0.92.55...v0.92.56) (2026-11-16)
 
 
