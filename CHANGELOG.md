@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.92.58](https://github.com/chanzuckerberg/fogg/compare/v0.92.57...v0.92.58) (2026-12-14)
+
+
+### Misc
+
+* Bump github.com/aws/aws-sdk-go-v2 from 1.49.0 to 1.49.1 ([#1257](https://github.com/chanzuckerberg/fogg/issues/1257)) ([80f60dc](https://github.com/chanzuckerberg/fogg/commit/80f60dc8a10dae84ebd202b7bb1a8b2d2a4572fc))
+
 ## [0.92.57](https://github.com/chanzuckerberg/fogg/compare/v0.92.56...v0.92.57) (2026-12-11)
 
 
