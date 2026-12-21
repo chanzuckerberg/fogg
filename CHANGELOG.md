@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.92.58](https://github.com/chanzuckerberg/fogg/compare/v0.92.57...v0.92.58) (2026-12-21)
+
+
+### Misc
+
+* Bump github.com/aws/aws-sdk-go-v2 from 1.49.0 to 1.49.1 ([#1257](https://github.com/chanzuckerberg/fogg/issues/1257)) ([80f60dc](https://github.com/chanzuckerberg/fogg/commit/80f60dc8a10dae84ebd202b7bb1a8b2d2a4572fc))
+* Bump github.com/aws/aws-sdk-go-v2 from 1.49.1 to 1.51.1 ([#1259](https://github.com/chanzuckerberg/fogg/issues/1259)) ([cfe5449](https://github.com/chanzuckerberg/fogg/commit/cfe54499db67e0183c21a2a042d90666e100193e))
+* Bump github.com/go-git/go-git/v5 from 5.19.4 to 5.19.5 ([#1261](https://github.com/chanzuckerberg/fogg/issues/1261)) ([7a9ab42](https://github.com/chanzuckerberg/fogg/commit/7a9ab42b8eb4044cf4f5587d4bda337e2578e883))
+* Bump github.com/hashicorp/hcl/v2 from 2.25.0 to 2.26.0 ([#1260](https://github.com/chanzuckerberg/fogg/issues/1260)) ([14148a6](https://github.com/chanzuckerberg/fogg/commit/14148a6f24421b6a7db394d0f2f9833dbc83e12b))
+
 ## [0.92.57](https://github.com/chanzuckerberg/fogg/compare/v0.92.56...v0.92.57) (2026-12-11)
 
 
