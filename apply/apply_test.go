@@ -10,6 +10,7 @@ import (
 	"path/filepath"
 	"strings"
 	"testing"
+	"testing/fstest"
 
 	v2 "github.com/chanzuckerberg/fogg/config/v2"
 	"github.com/chanzuckerberg/fogg/plan"
@@ -480,6 +481,20 @@ func TestUpdateLocalsFromPlan_ComponentTerraformVersion(t *testing.T) {
 		r.Equal(apiVersion, *locals.Locals.Envs["staging"]["api"].TerraformVersion,
 			"api component should have its own terraform_version")
 	})
+}
+
+func TestApplyTreeRemovesFileFromDestination(t *testing.T) {
+	dest := afero.NewMemMapFs()
+	base := getNonExistentDirectoryName()
+	target := filepath.Join(base, "obsolete.tf")
+	require.NoError(t, dest.MkdirAll(base, 0755))
+	require.NoError(t, afero.WriteFile(dest, target, []byte("obsolete"), 0644))
+	source := fstest.MapFS{"obsolete.tf.rm": {}}
+
+	require.NoError(t, applyTree(dest, source, nil, base, nil))
+	exists, err := afero.Exists(dest, target)
+	require.NoError(t, err)
+	require.False(t, exists, ".rm template left the file in the destination filesystem")
 }
 
 func TestRemoveExtension(t *testing.T) {
